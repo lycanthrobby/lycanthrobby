@@ -30,6 +30,6 @@ I really need to work on my strawpage, ughfff
 
 </center><center><img src="IMG_5943.jpeg" alt="Bucky"><center></center>   That’s my man…MY MAN MY MAN MY MANNNN
 
-I am a Bucky Barnes Yume! I am hypersharing, pls int if you’re a double!!!
+I am a Bucky Barnes and Shang-Chi Yume! I am hypersharing, pls int if you’re a double!!!
 
 Multishipper!: Stucky (MCU), Sambucky, Winterhawk, Winterwidow, Clintasha, Winterwidowhawk, Caps Qaurtet, Romanrogers. Please dni if you like Winterbaron or Winterbones, I’m highly uncomfortable with those ships.
