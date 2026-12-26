@@ -14,9 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Noah or Robby! He/Him; Bisexual (masc leaning), Trans, as well as Aroace! That being said, please do NOT make sexual remarks around me OR towards me, even if it’s in a joking manner. I am very uncomfortable with things of that nature, always have been and always will be. You might be saying, “Oh well ur into DMMD and stuff.” I can still like media with those topics, and still be aroace. I just don’t like to think of MYSELF in those situations, it’s js not my cup of tea <3
+Noah or Robby! He/It/; Bisexual (masc leaning), Trans, as well as Aroace! That being said, please do NOT make sexual remarks around me OR towards me, even if it’s in a joking manner. I am very uncomfortable with things of that nature, always have been and always will be. You might be saying, “Oh well ur into DMMD and stuff.” I can still like media with those topics, and still be aroace. I just don’t like to think of MYSELF in those situations, it’s js not my cup of tea <3
 
-18 years old! I ask that if you’re under 15-16, to not interact with me, unless we are already friends. Thank you <3
+18 years dead! I ask that if you’re under 15, to not interact with me, unless we are already friends. Thank you <3
 
 I block VERY freely. Please respect that, and my boundaries.
 
@@ -32,4 +32,4 @@ I really need to work on my strawpage, ughfff
 
 I am a Bucky Barnes and Shang-Chi Yume! I am hypersharing, pls int if you’re a double!!!
 
-Multishipper!: Stucky (MCU), Sambucky, Winterhawk, Winterwidow, Clintasha, Winterwidowhawk, Caps Qaurtet, Romanrogers. Please dni if you like Winterbaron or Winterbones, I’m highly uncomfortable with those ships.
+Multishipper!: Gamchi / Ten Of Heart, Romy, Roshangbo (Rogue, Gambit and Shang-Chi), Sambucky, Winterhawk, Winterwidow, Romanrogers, etc. Please MAJOR dni if you ship COMIC Stucky specifically, as well as Winterbaron and Winterbones. MCU Stucky is fine, but if you ship them in the comics I will block you; That is nasty.
